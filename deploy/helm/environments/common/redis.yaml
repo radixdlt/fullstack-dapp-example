@@ -1,4 +1,8 @@
 architecture: standalone
+image:
+  registry: public.ecr.aws
+  repository: u2o0d2a1/bitnami-redis
+  tag: 7.2.4-debian-12-r16
 auth:
   enabled: false
 master:
@@ -17,9 +21,9 @@ master:
 metrics:
   enabled: true
   image:
-    registry: docker.io
-    repository: bitnami/redis-exporter
-    tag: 1.58.0-debian-12-r4
+    registry: public.ecr.aws
+    repository: u2o0d2a1/bitnami-redis-exporter
+    tag: 1.58.0-debian-12-r7
   containerPorts:
     http: 9121
   redisTargetHost: "localhost"
